@@ -1,40 +1,27 @@
-# Hi, I'm Haseeb Ahmad
+# Haseeb Ahmad
 
-I am building an internship-ready software engineering portfolio focused on Python, computer vision, AI tooling, Docker, and application security.
+I'm a Software Engineering student. I build web apps with TypeScript and computer vision projects with Python.
 
-## Current Focus
+## Movetrace
 
-- Building real-time computer vision experiments with OpenCV and MediaPipe
-- Strengthening Python fundamentals through small CLI projects
-- Learning Docker and DevOps workflows through hands-on labs
-- Exploring AI security, LLM tools, and secure application design
+A chess training app that finds the mistakes you keep repeating. It imports your Chess.com games, analyzes them with Stockfish in the browser, and turns your mistakes into puzzles.
 
-## Featured Projects
+[![Movetrace demo](https://raw.githubusercontent.com/haseebahmad60/movetrace/main/docs/demo.gif)](https://movetrace-54w.pages.dev)
 
-| Project | Focus |
-|---|---|
-| [Magic Hand Portal](https://github.com/haseebahmad60/magic-hand-portal) | Real-time hand-gesture visual effects with Python, OpenCV, and MediaPipe |
-| [compVision](https://github.com/haseebahmad60/compVision) | Computer-vision experiments with gesture-driven effects |
-| [Docker Learning Lab](https://github.com/haseebahmad60/docker-learning-lab) | Daily Docker fundamentals and container practice |
-| [Python Roadmap](https://github.com/haseebahmad60/python-roadmap) | Python learning journal with small CLI projects |
+**[Try it with sample games](https://movetrace-54w.pages.dev)** · [Source code](https://github.com/haseebahmad60/movetrace)
 
-## Tech Stack
+Built with React, TypeScript, WebAssembly, Fastify and PostgreSQL.
 
-Python, TypeScript, Next.js, OpenCV, MediaPipe, Docker, Git, Supabase, Tailwind CSS
+## More projects
 
-## Learning Roadmap
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [AnimeVision](https://github.com/haseebahmad60/compVision) | Webcam effects controlled by hand and body poses | Python, OpenCV, MediaPipe |
+| [Magic Hand Portal](https://github.com/haseebahmad60/magic-hand-portal) | Draws portals, lightning and shields from hand gestures | Python, OpenCV, NumPy |
+| [Website Status Monitor](https://github.com/haseebahmad60/website-status-monitor) | Checks websites from the command line and logs the results | Python, Requests |
 
-- Improve Python project structure, testing, and packaging
-- Build stronger computer vision demos with screenshots and videos
-- Practice Docker Compose, networking, volumes, and deployment workflows
-- Study application security through OWASP and AI-security projects
-- Contribute to open-source projects when I can make meaningful improvements
-
-## How I Work
-
-I value clear documentation, practical projects, and honest learning notes. My goal is to keep improving the quality of each repository so the portfolio shows steady engineering growth, not exaggerated claims.
+I also keep my practice work public: a [Python roadmap](https://github.com/haseebahmad60/python-roadmap) and a [Docker learning lab](https://github.com/haseebahmad60/docker-learning-lab).
 
 ## Contact
 
-- GitHub: [haseebahmad60](https://github.com/haseebahmad60)
-- Email: haseebje835@gmail.com
+[haseebje835@gmail.com](mailto:haseebje835@gmail.com)
